@@ -199,7 +199,6 @@ Os experimentos também evidenciaram a relevância de características como temp
 **Desenvolvido por:**
 
 Clara de Lima Adriano  
-Antonia Tamires Costa Veras
 
 Ciência da Computação — IFCE, Campus Iguatu
 
